@@ -23,8 +23,6 @@
 
 ## 截图
 
-> 建议将以下图片放在 `docs/assets/` 下，并替换为真实截图路径。
-
 ![App Overview](docs/assets/app-overview.png)
 ![Workflow DAG](docs/assets/workflow-dag.png)
 ![Orion Agent Stream](docs/assets/orion-agent-stream.png)
